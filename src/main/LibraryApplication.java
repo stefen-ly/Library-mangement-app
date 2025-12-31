@@ -33,8 +33,8 @@ public class LibraryApplication {
      */
     public void start() {
         System.out.println("\n╔════════════════════════════════════════╗");
-        System.out.println("║   LIBRARY MANAGEMENT SYSTEM v1.0      ║");
-        System.out.println("║   Welcome to Your Library!             ║");
+        System.out.println("║    LIBRARY MANAGEMENT SYSTEM v1.0      ║");
+        System.out.println("║       Welcome to Your Library!         ║");
         System.out.println("╚════════════════════════════════════════╝\n");
 
         while (running) {

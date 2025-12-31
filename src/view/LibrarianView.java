@@ -27,7 +27,7 @@ public class LibrarianView {
 
     public void displayLibrarianMenu() {
         System.out.println("\n========================================");
-        System.out.println("    LIBRARIAN Menu");
+        System.out.println("    LIBRARIAN MENU");
         System.out.println("========================================");
         System.out.println("[1]. View All Books");
         System.out.println("[2]. View All Members");
@@ -124,7 +124,8 @@ public class LibrarianView {
 
     private void viewLowStockBooks() {
         System.out.println("\n--- Low Stock Books ---");
-        int threshold = getIntInput("Enter threshold (view books with available copy <= threshold): ");
+        System.out.println("View books with available copy <= threshold");
+        int threshold = getIntInput("Enter threshold: ");
 
         List<Book> lowStockBooks = bookController.getLowStockBooks(threshold);
 
