@@ -78,6 +78,7 @@ public class LibrarianView {
                     searchBookByAuthor();
                     break;
                 case 0:
+
                     return;
                 default:
                     System.out.println("Invalid choice. Please try again.");
@@ -111,6 +112,7 @@ public class LibrarianView {
         if (book == null) {
             System.out.println("Book not found.");
             return;
+
         }
 
         System.out.println("Current Book: " + book.getTitle());
